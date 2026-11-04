@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="ur">
+  <xacro:arg name="gripper" default="$(optenv UR_GRIPPER onrobot_rg2)"/>
+  <xacro:arg name="prefix" default=""/>
+
+  <xacro:property name="selected_gripper" value="$(arg gripper)"/>
+  <xacro:property name="p" value="$(arg prefix)"/>
+
+  <xacro:include filename="$(find moveit_config)/config/ur.srdf.xacro"/>
+
+  <!-- Wrist Camera Collisions -->
+  <disable_collisions link1="${p}camera_wrist_link" link2="${p}wrist_1_link" reason="Never"/>
+  <disable_collisions link1="${p}camera_wrist_link" link2="${p}wrist_2_link" reason="Never"/>
+  <disable_collisions link1="${p}camera_wrist_link" link2="${p}wrist_3_link" reason="Adjacent"/>
+  <disable_collisions link1="${p}camera_wrist_link" link2="${p}forearm_link" reason="Never"/>
+
+  <xacro:if value="${selected_gripper == 'robotiq_2f_85'}">
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}robotiq_85_base_link" reason="Adjacent"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}left_knuckle_link" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}right_knuckle_link" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}left_finger_link" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}right_finger_link" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}left_inner_knuckle_link" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}right_inner_knuckle_link" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}left_finger_tip_link" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}right_finger_tip_link" reason="Never"/>
+  </xacro:if>
+
+  <xacro:if value="${selected_gripper == 'robotiq_2f_140'}">
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}robotiq_140_base_link" reason="Adjacent"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}left_outer_knuckle" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}right_outer_knuckle" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}left_outer_finger" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}right_outer_finger" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}left_inner_finger" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}right_inner_finger" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}left_inner_knuckle" reason="Never"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}right_inner_knuckle" reason="Never"/>
+  </xacro:if>
+
+  <xacro:unless value="${selected_gripper == 'robotiq_2f_85' or selected_gripper == 'robotiq_2f_140'}">
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}gripper_bracket" reason="Adjacent"/>
+    <disable_collisions link1="${p}camera_wrist_link" link2="${p}gripper_body" reason="Never"/>
+  </xacro:unless>
+</robot>

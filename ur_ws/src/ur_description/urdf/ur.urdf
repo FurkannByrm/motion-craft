@@ -236,8 +236,8 @@
     <origin rpy="1.5707963267948966 0 1.5707963267948966" xyz="0 0 0"/>
     <parent link="flange"/>
     <child link="tool0"/>
-  </joint>
-  <link name="robotiq_arg2f_base_link">
+ </joint>
+<link name="robotiq_arg2f_base_link">
     <inertial>
       <origin rpy="0 0 0" xyz="8.625E-08 -4.6583E-06 0.03145"/>
       <mass value="0.22652"/>
@@ -246,16 +246,16 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-          <mesh filename="package://ur_gripper/meshes/robotiq/collision/robotiq_arg2f_85_base_link.stl"/>
+        <mesh filename="package://ur_gripper/meshes/robotiq/collision/robotiq_arg2f_base_link.stl"/>
       </geometry>
-      <material name="">
-        <color rgba="0.1 0.1 0.1 1"/>
+      <material name="robotiq_black">
+        <color rgba="0.1 0.1 0.1 1.0"/>
       </material>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/collision/robotiq_arg2f_85_base_link.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://ur_gripper/meshes/robotiq/collision/robotiq_arg2f_base_link.stl"/>
       </geometry>
     </collision>
   </link>
@@ -271,7 +271,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/visual/robotiq_arg2f_85_outer_knuckle.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/visual/robotiq_arg2f_85_outer_knuckle.dae" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -280,7 +280,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/collision/robotiq_arg2f_85_outer_knuckle.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/collision/robotiq_arg2f_85_outer_knuckle.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </collision>
   </link>
@@ -293,7 +293,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/visual/robotiq_arg2f_85_outer_finger.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/visual/robotiq_arg2f_85_outer_finger.dae" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="">
         <color rgba="0.1 0.1 0.1 1"/>
@@ -302,7 +302,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/collision/robotiq_arg2f_85_outer_finger.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/collision/robotiq_arg2f_85_outer_finger.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </collision>
   </link>
@@ -315,7 +315,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/visual/robotiq_arg2f_85_inner_finger.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/visual/robotiq_arg2f_85_inner_finger.dae" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="">
         <color rgba="0.1 0.1 0.1 1"/>
@@ -324,15 +324,13 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/collision/robotiq_arg2f_85_inner_finger.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/collision/robotiq_arg2f_85_inner_finger.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </collision>
   </link>
   <link name="left_inner_finger_pad">
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
-      f
-        
       <geometry>
         <box size="0.022 0.00635 0.0375"/>
       </geometry>
@@ -359,7 +357,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/visual/robotiq_arg2f_85_inner_knuckle.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/visual/robotiq_arg2f_85_inner_knuckle.dae" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="">
         <color rgba="0.1 0.1 0.1 1"/>
@@ -368,7 +366,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/collision/robotiq_arg2f_85_inner_knuckle.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/collision/robotiq_arg2f_85_inner_knuckle.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </collision>
   </link>
@@ -381,7 +379,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/visual/robotiq_arg2f_85_outer_knuckle.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/visual/robotiq_arg2f_85_outer_knuckle.dae" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1"/>
@@ -390,7 +388,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/collision/robotiq_arg2f_85_outer_knuckle.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/collision/robotiq_arg2f_85_outer_knuckle.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </collision>
   </link>
@@ -403,7 +401,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/visual/robotiq_arg2f_85_outer_finger.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/visual/robotiq_arg2f_85_outer_finger.dae" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="">
         <color rgba="0.1 0.1 0.1 1"/>
@@ -412,7 +410,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/collision/robotiq_arg2f_85_outer_finger.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/collision/robotiq_arg2f_85_outer_finger.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </collision>
   </link>
@@ -425,7 +423,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/visual/robotiq_arg2f_85_inner_finger.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/visual/robotiq_arg2f_85_inner_finger.dae" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="">
         <color rgba="0.1 0.1 0.1 1"/>
@@ -434,15 +432,13 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/collision/robotiq_arg2f_85_inner_finger.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/collision/robotiq_arg2f_85_inner_finger.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </collision>
   </link>
   <link name="right_inner_finger_pad">
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
-      f
-        
       <geometry>
         <box size="0.022 0.00635 0.0375"/>
       </geometry>
@@ -469,7 +465,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/visual/robotiq_arg2f_85_inner_knuckle.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/visual/robotiq_arg2f_85_inner_knuckle.dae" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="">
         <color rgba="0.1 0.1 0.1 1"/>
@@ -478,11 +474,11 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://ur_gripper/meshes/collision/robotiq_arg2f_85_inner_knuckle.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://ur_gripper/meshes/robotiq/collision/robotiq_arg2f_85_inner_knuckle.dae" scale="0.001 0.001 0.001"/>
       </geometry>
     </collision>
   </link>
-  <joint name="finger_joint" type="revolute">
+  <joint name="left_knuckle_joint" type="revolute">
     <origin rpy="0 0 3.141592653589793" xyz="0 -0.0306011 0.054904"/>
     <parent link="robotiq_arg2f_base_link"/>
     <child link="left_outer_knuckle"/>
@@ -496,13 +492,12 @@
     <axis xyz="1 0 0"/>
   </joint>
   <joint name="left_inner_knuckle_joint" type="revolute">
-    <!-- <origin xyz="0 ${reflect * -0.0127} 0.06142" rpy="${pi / 2 + .725} 0 ${(reflect - 1) * pi / 2}" /> -->
     <origin rpy="0 0 3.141592653589793" xyz="0 -0.0127 0.06142"/>
     <parent link="robotiq_arg2f_base_link"/>
     <child link="left_inner_knuckle"/>
     <axis xyz="1 0 0"/>
     <limit effort="1000" lower="0" upper="0.8757" velocity="2.0"/>
-    <mimic joint="finger_joint" multiplier="1" offset="0"/>
+    <mimic joint="robotiq_85_left_knuckle_joint" multiplier="1" offset="0"/>
   </joint>
   <joint name="left_inner_finger_joint" type="revolute">
     <origin rpy="0 0 0" xyz="0 0.0061 0.0471"/>
@@ -510,7 +505,7 @@
     <child link="left_inner_finger"/>
     <axis xyz="1 0 0"/>
     <limit effort="1000" lower="-0.8757" upper="0" velocity="2.0"/>
-    <mimic joint="finger_joint" multiplier="-1" offset="0"/>
+    <mimic joint="robotiq_85_left_knuckle_joint" multiplier="-1" offset="0"/>
   </joint>
   <joint name="left_inner_finger_pad_joint" type="fixed">
     <origin rpy="0 0 0" xyz="0 -0.0220203446692936 0.03242"/>
@@ -524,7 +519,7 @@
     <child link="right_outer_knuckle"/>
     <axis xyz="1 0 0"/>
     <limit effort="1000" lower="0" upper="0.81" velocity="2.0"/>
-    <mimic joint="finger_joint" multiplier="1" offset="0"/>
+    <mimic joint="robotiq_85_left_knuckle_joint" multiplier="1" offset="0"/>
   </joint>
   <joint name="right_outer_finger_joint" type="fixed">
     <origin rpy="0 0 0" xyz="0 0.0315 -0.0041"/>
@@ -533,13 +528,12 @@
     <axis xyz="1 0 0"/>
   </joint>
   <joint name="right_inner_knuckle_joint" type="revolute">
-    <!-- <origin xyz="0 ${reflect * -0.0127} 0.06142" rpy="${pi / 2 + .725} 0 ${(reflect - 1) * pi / 2}" /> -->
     <origin rpy="0 0 0.0" xyz="0 0.0127 0.06142"/>
     <parent link="robotiq_arg2f_base_link"/>
     <child link="right_inner_knuckle"/>
     <axis xyz="1 0 0"/>
     <limit effort="1000" lower="0" upper="0.8757" velocity="2.0"/>
-    <mimic joint="finger_joint" multiplier="1" offset="0"/>
+    <mimic joint="robotiq_85_left_knuckle_joint" multiplier="1" offset="0"/>
   </joint>
   <joint name="right_inner_finger_joint" type="revolute">
     <origin rpy="0 0 0" xyz="0 0.0061 0.0471"/>
@@ -547,7 +541,7 @@
     <child link="right_inner_finger"/>
     <axis xyz="1 0 0"/>
     <limit effort="1000" lower="-0.8757" upper="0" velocity="2.0"/>
-    <mimic joint="finger_joint" multiplier="-1" offset="0"/>
+    <mimic joint="robotiq_85_left_knuckle_joint" multiplier="-1" offset="0"/>
   </joint>
   <joint name="right_inner_finger_pad_joint" type="fixed">
     <origin rpy="0 0 0" xyz="0 -0.0220203446692936 0.03242"/>
@@ -557,7 +551,7 @@
   </joint>
   <transmission name="finger_joint_trans">
     <type>transmission_interface/SimpleTransmission</type>
-    <joint name="finger_joint">
+    <joint name="left_knuckle_joint">
       <hardwareInterface>PositionJointInterface</hardwareInterface>
     </joint>
     <actuator name="finger_joint_motor">
@@ -568,7 +562,6 @@
     <disableFixedJointLumping>true</disableFixedJointLumping>
   </gazebo>
   <!-- Attach the gripper to tool0 -->
-  <!-- Attach gripper to wrist_3_link with corrected rotation -->
   <joint name="gripper_joint" type="fixed">
     <parent link="tool0"/>
     <child link="robotiq_arg2f_base_link"/>
@@ -577,15 +570,6 @@
       <disableFixedJointLumping>true</disableFixedJointLumping>
     </gazebo>
   </joint>
-  <!-- Define the gripper with a meaningful prefix -->
-  <!-- 
-=   <xacro:include filename="$(find ur_description)/urdf/gazebo_sim_ros2_control.urdf.xacro" />
-   <xacro:load_gazebo_sim_ros2_control_plugin
-     robot_name="$(arg robot_name)"
-     use_gazebo="$(arg use_gazebo)"/>
-
-   <xacro:include filename="$(find ur_description)/urdf/ur.ros2_control.xacro" />
-<xacro:ur_ros2_control name="ur_robot" initial_positions_file="$(find ur_description)/config/initial_positions.yaml"/> -->
   <link name="torso_link">
     <inertial>
       <origin xyz="0 0 0.50"/>
